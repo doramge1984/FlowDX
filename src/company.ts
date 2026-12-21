@@ -22,7 +22,7 @@ export const FAQ = [
   },
   {
     q: '교원연수나 공무원 대상 AI 강의도 가능한가요?',
-    a: '네. 인천시교육청 교육연수원, 경기도교육청 율곡연수원(5급 공무원 정책보고서 작성 AI 강의), 경기도교육연구원, 고려대학교 사업단, 한국과학창의재단, 구글코리아 제미나이 아카데미(Gemini Academy) 등에서 교원·공무원·연구원 대상 AI 연수를 진행했습니다.',
+    a: '네. 인천광역시교육청 학부모 아카데미, 인천시교육청 교육연수원, 경기도교육청 율곡연수원(5급 공무원 정책보고서 작성 AI 강의), 경기도교육연구원, 고려대학교 사업단, 한국과학창의재단, 구글코리아 제미나이 아카데미(Gemini Academy) 등에서 교원·공무원·연구원 대상 AI 연수를 진행했습니다.',
   },
   {
     q: '기업이나 소상공인도 교육을 받을 수 있나요?',
@@ -68,4 +68,18 @@ export const PRESS = [
     summary: '공교육 현장의 근본적 변화를 이끄는 파트너로서, 인천시교육청 교원들의 미래 교육 역량을 한층 끌어올렸다는 평가를 받았습니다.',
     url: '',
   },
+];
+
+// 주요 실적 (Impact & Records). 최신순으로 적으면 됩니다.
+export const RECORDS = [
+  { date: '2026. 12', title: '인천광역시교육청', desc: 'AI 시대 자녀교육을 위한 학부모 아카데미', category: 'Public & Gov' },
+  { date: '2026. 01', title: '경기도교육연구원', desc: '박사급 연구원 대상 AI 역량 강화 강의', category: 'Public & Gov' },
+  { date: '2025. 12~', title: '위례중·명륜여중·송전중 등', desc: '전국 소재 중학교 교원연수', category: 'Edu & Teachers' },
+  { date: '2025. 11', title: '인천시교육청 교육연수원', desc: 'AI 주도 시대, 구글로 수업하기', category: 'Public & Gov' },
+  { date: '2025. 10', title: '경기도교육청 율곡연수원', desc: '5급 공무원 정책보고서 작성 AI 강의', category: 'Public & Gov' },
+  { date: '2025. 10', title: '파주교육청 관내 초등학교', desc: 'AI 시대 우리 아이와 함께 성장하기', category: 'Global & Spec' },
+  { date: '2025. 06', title: '구글코리아 본사', desc: '제미나이 아카데미(Gemini Academy) 강의', category: 'Global & Spec' },
+  { date: '2025. 06', title: '고려대학교 사업단', desc: '교원연수 강사양성과정 실전 연수 진행', category: 'Edu & Teachers' },
+  { date: '2025. 02~', title: '대원외고·위례한빛고 등', desc: '특목고 및 일반고 교원연수', category: 'Edu & Teachers' },
+  { date: '2025. 01~', title: '한국과학창의재단', desc: '찾아가는 학교 컨설팅', category: 'Edu & Teachers' },
 ];
