@@ -6,6 +6,7 @@
 import { Icon } from '@iconify/react';
 import { Background3D } from './components/Background3D';
 import { ContactForm } from './components/ContactForm';
+import { COMPANY, FAQ } from './company';
 
 export default function App() {
   return (
@@ -30,11 +31,13 @@ export default function App() {
               referrerPolicy="no-referrer"
             />
           </a>
+          <a href="#contact" className="md:hidden font-serif italic text-lg px-5 py-1.5 border border-slate-600 text-slate-200 hover:bg-white hover:text-slate-900 transition-all rounded-full">문의하기</a>
           <div className="hidden md:flex items-center gap-10">
             <a href="#mission" className="font-mono text-sm text-slate-300 hover:text-white uppercase tracking-widest transition-colors">About</a>
             <a href="#experts" className="font-mono text-sm text-slate-300 hover:text-white uppercase tracking-widest transition-colors">Experts</a>
             <a href="#program" className="font-mono text-sm text-slate-300 hover:text-white uppercase tracking-widest transition-colors">Program</a>
             <a href="#impact" className="font-mono text-sm text-slate-300 hover:text-white uppercase tracking-widest transition-colors">Impact</a>
+            <a href="#faq" className="font-mono text-sm text-slate-300 hover:text-white uppercase tracking-widest transition-colors">FAQ</a>
             <a href="#contact" className="font-serif italic text-xl px-6 py-1.5 border border-slate-600 text-slate-200 hover:bg-white hover:text-slate-900 transition-all rounded-full">문의하기</a>
           </div>
         </div>
@@ -327,7 +330,7 @@ export default function App() {
         </section>
 
         {/* Section 4: Infinite Ticker Records */}
-        <section className="py-24 border-y border-slate-200 bg-white overflow-hidden flex flex-col justify-center relative">
+        <section id="impact" className="py-24 border-y border-slate-200 bg-white overflow-hidden flex flex-col justify-center relative">
           {/* Subtle gradient overlay for edges */}
           <div className="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-white to-transparent z-10 pointer-events-none"></div>
           <div className="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-white to-transparent z-10 pointer-events-none"></div>
@@ -360,7 +363,7 @@ export default function App() {
                 { date: "2025. 06", title: "구글코리아 본사", desc: "제미나이 아카데미(Gemini Academy) 강의", category: "Global & Spec" },
                 { date: "2025. 10", title: "파주교육청 관내 초등학교", desc: "AI 시대 우리 아이와 함께 성장하기", category: "Global & Spec" },
               ].map((record, i) => (
-                <div key={i} className="inline-flex flex-col justify-center px-12 py-10 border-y border-r border-slate-100 min-w-[420px] hover:bg-slate-50 transition-colors cursor-default first:border-l group/card">
+                <div key={i} aria-hidden={i >= 9 ? true : undefined} className="inline-flex flex-col justify-center px-12 py-10 border-y border-r border-slate-100 min-w-[420px] hover:bg-slate-50 transition-colors cursor-default first:border-l group/card">
                   <div className="flex items-center gap-4 mb-5">
                     <span className="px-3 py-1.5 bg-indigo-50 text-indigo-700 text-[11px] font-bold tracking-widest uppercase rounded-full border border-indigo-100">{record.category}</span>
                     <span className="font-mono text-sm text-slate-400 flex items-center gap-2">
@@ -376,6 +379,28 @@ export default function App() {
           </div>
         </section>
 
+
+        {/* Section 5: FAQ (검색엔진·AI 검색이 회사 정보를 이해하도록 돕는 자주 묻는 질문) */}
+        <section id="faq" className="py-32 px-6 bg-white relative border-t border-neutral-200">
+          <div className="max-w-4xl mx-auto">
+            <div className="flex items-center gap-3 mb-6">
+              <div className="h-px w-8 bg-indigo-600"></div>
+              <span className="font-mono text-sm text-indigo-600 uppercase tracking-widest">FAQ</span>
+            </div>
+            <h2 className="font-serif text-4xl md:text-5xl text-ink tracking-tight mb-14">자주 묻는 질문</h2>
+            <div className="divide-y divide-neutral-200 border-y border-neutral-200">
+              {FAQ.map((f) => (
+                <details key={f.q} className="group py-7">
+                  <summary className="flex items-center justify-between gap-6 cursor-pointer list-none text-xl md:text-2xl font-bold text-slate-900 hover:text-indigo-700 transition-colors">
+                    <h3>{f.q}</h3>
+                    <Icon icon="solar:alt-arrow-down-linear" className="shrink-0 text-2xl text-indigo-400 transition-transform group-open:rotate-180" />
+                  </summary>
+                  <p className="mt-5 text-[17px] text-neutral-600 font-light leading-relaxed">{f.a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
 
         {/* Section 6: Contact */}
         <section id="contact" className="py-32 px-6 relative border-t border-neutral-200 overflow-hidden">
@@ -397,7 +422,7 @@ export default function App() {
               <div className="space-y-8 border-l pl-8 border-neutral-300">
                 <div>
                   <span className="block font-mono text-xs uppercase text-neutral-400 mb-2">Official Email</span>
-                  <span className="font-mono text-xl text-ink">ai@flowdx.kr</span>
+                  <a href={`mailto:${COMPANY.email}`} className="font-mono text-xl text-ink hover:text-indigo-600 transition-colors">{COMPANY.email}</a>
                 </div>
                 <div>
                   <span className="block font-mono text-xs uppercase text-neutral-400 mb-2">Our Slogan</span>
@@ -423,6 +448,14 @@ export default function App() {
               referrerPolicy="no-referrer"
             />
           </div>
+          <address className="not-italic mb-8 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-neutral-500">
+            <span>상호 {COMPANY.name}({COMPANY.nameKo})</span>
+            {COMPANY.ceo && <span>대표 {COMPANY.ceo}</span>}
+            {COMPANY.bizNumber && <span>사업자등록번호 {COMPANY.bizNumber}</span>}
+            {COMPANY.address && <span>주소 {COMPANY.address}</span>}
+            {COMPANY.phone && <span>전화 <a href={`tel:${COMPANY.phone}`} className="hover:text-indigo-600">{COMPANY.phone}</a></span>}
+            <span>이메일 <a href={`mailto:${COMPANY.email}`} className="hover:text-indigo-600">{COMPANY.email}</a></span>
+          </address>
           <span className="font-mono text-xs text-neutral-400 uppercase tracking-[0.2em] flex items-center gap-2">
             © <span className="font-serif text-sm tracking-normal capitalize bg-clip-text text-transparent bg-gradient-to-br from-ink via-indigo-900 to-indigo-600">FlowDX</span> — NEXT GENERATION AI EDUCATION PARTNER
           </span>
