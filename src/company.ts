@@ -76,6 +76,7 @@ export const RECORDS = [
   { date: '2026. 11', title: '대진대학교', desc: '교수 특강 (구글 도구·바이브코딩)', category: 'University' },
   { date: '2026. 11', title: '경기도교육청 율곡연수원', desc: '7급 직무역량 향상과정 · 교육공무직원 역량향상과정', category: 'Public & Gov' },
   { date: '2026. 10', title: '순천대학교', desc: '제조 현장 업무자동화 (재직자 대상)', category: 'Industry' },
+  { date: '2026. 09~10', title: '용인·이천 교육지원청 등', desc: '교육행정직·방과후 지원인력 AI 역량강화 연수', category: 'Public & Gov' },
   { date: '2026. 09', title: '고려대학교', desc: '구글 대학생 제미나이 연수 (고용노동부·Google)', category: 'University' },
   { date: '2026. 09', title: '경기도교육청 율곡연수원', desc: '6급 승진자 「제미나이 & 노트북LM, A.I라는 키」', category: 'Public & Gov' },
   { date: '2026. 04', title: '한양대학교', desc: '제미나이 아카데미 (교직원)', category: 'University' },
