@@ -6,7 +6,7 @@
 import { Icon } from '@iconify/react';
 import { Background3D } from './components/Background3D';
 import { ContactForm } from './components/ContactForm';
-import { COMPANY, FAQ } from './company';
+import { COMPANY, FAQ, PRESS } from './company';
 
 export default function App() {
   return (
@@ -123,7 +123,7 @@ export default function App() {
               </div>
               <div className="md:w-1/2 md:pt-12">
                 <p className="text-xl text-neutral-600 font-light leading-relaxed border-l-2 border-indigo-100 pl-6">
-                  FlowDX는 단순한 강사진이 아닌, 글로벌 기술력을 검증받은 국내 최고 수준의 <strong className="text-indigo-600 font-medium">구글 인증 전문가 집단</strong>과 함께합니다.
+                  FlowDX는 <strong className="text-indigo-600 font-medium">구글 공식 PD 파트너사</strong>로서, 단순한 강사진이 아닌 글로벌 기술력을 검증받은 국내 최고 수준의 <strong className="text-indigo-600 font-medium">구글 인증 전문가 집단</strong>과 함께합니다.
                 </p>
               </div>
             </div>
@@ -299,29 +299,29 @@ export default function App() {
                 </div>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                  {/* Media Card 1 */}
-                  <div className="group flex flex-col gap-6 p-10 bg-white border border-slate-200 shadow-sm rounded-2xl hover:shadow-xl hover:border-indigo-200 transition-all duration-400">
-                    <div className="flex flex-col justify-center">
-                      <div className="flex items-center gap-3 mb-5">
-                        <span className="w-2 h-2 rounded-full bg-blue-500"></span>
-                        <span className="text-indigo-600 text-xs font-bold tracking-widest uppercase">MEDIA TODAY ASIA</span>
-                      </div>
-                      <h4 className="text-2xl font-bold text-slate-900 mb-4 leading-snug group-hover:text-indigo-700 transition-colors">파주교육지원청, AI 소통 역량<br/>강화 연수 운영</h4>
-                      <p className="text-[15px] text-slate-600 line-clamp-3 leading-relaxed font-light">'2025 파주 通通통통 교육공동체'의 디지털 전환을 위해 FlowDX가 함께했습니다. 미래 교육의 새로운 패러다임을 제시하며 성공적으로 마무리되었습니다.</p>
-                    </div>
-                  </div>
-                  
-                  {/* Media Card 2 */}
-                  <div className="group flex flex-col gap-6 p-10 bg-white border border-slate-200 shadow-sm rounded-2xl hover:shadow-xl hover:border-indigo-200 transition-all duration-400">
-                    <div className="flex flex-col justify-center">
-                      <div className="flex items-center gap-3 mb-5">
-                        <span className="w-2 h-2 rounded-full bg-indigo-500"></span>
-                        <span className="text-indigo-600 text-xs font-bold tracking-widest uppercase">J NEWS TIMES</span>
-                      </div>
-                      <h4 className="text-2xl font-bold text-slate-900 mb-4 leading-snug group-hover:text-indigo-700 transition-colors">인천교육연수원, 초·중등<br/>교실수업혁명 직무연수 성료</h4>
-                      <p className="text-[15px] text-slate-600 line-clamp-3 leading-relaxed font-light">공교육 현장의 근본적 변화를 이끄는 파트너로서, 인천시교육청 교원들의 미래 교육 역량을 한층 끌어올렸다는 평가를 받았습니다.</p>
-                    </div>
-                  </div>
+                  {PRESS.map((p) => {
+                    const body = (
+                      <>
+                        <div className="flex items-center justify-between gap-3 mb-5">
+                          <span className="flex items-center gap-3">
+                            <span className="w-2 h-2 rounded-full bg-indigo-500"></span>
+                            <span className="text-indigo-600 text-xs font-bold tracking-widest uppercase">{p.media}</span>
+                          </span>
+                          {p.date && <span className="font-mono text-xs text-slate-400">{p.date}</span>}
+                        </div>
+                        {p.kind && <span className="self-start mb-3 px-3 py-1 bg-indigo-50 text-indigo-700 text-[11px] font-bold rounded-full border border-indigo-100">{p.kind}</span>}
+                        <h3 className="text-2xl font-bold text-slate-900 mb-4 leading-snug group-hover:text-indigo-700 transition-colors">{p.title}</h3>
+                        <p className="text-[15px] text-slate-600 line-clamp-3 leading-relaxed font-light">{p.summary}</p>
+                        {p.url && <span className="mt-auto pt-6 text-sm font-medium text-indigo-600 flex items-center gap-1">기사 보기 <Icon icon="solar:arrow-right-up-linear" /></span>}
+                      </>
+                    );
+                    const cls = "group flex flex-col p-10 bg-white border border-slate-200 shadow-sm rounded-2xl hover:shadow-xl hover:border-indigo-200 transition-all duration-400";
+                    return p.url ? (
+                      <a key={p.title} href={p.url} target="_blank" rel="noopener noreferrer" className={cls}>{body}</a>
+                    ) : (
+                      <article key={p.title} className={cls}>{body}</article>
+                    );
+                  })}
                 </div>
               </div>
 

@@ -19,7 +19,7 @@ export function jsonLd() {
     email: COMPANY.email,
     slogan: '기술의 소외 없는 흐름을 통해, 모두를 위한 디지털 기회를 확장합니다.',
     description:
-      'FlowDX는 구글 인증 전문가(Google Certified Trainer·Coach) 그룹이 함께하는 AI·디지털 전환(DX) 교육 기업입니다. 학교·교육청·공공기관·기업을 대상으로 생성형 AI 교육, 교원연수, DX 컨설팅, 배리어 프리 AI 교육을 제공합니다.',
+      'FlowDX는 구글 공식 PD 파트너사로, 구글 인증 전문가(Google Certified Trainer·Coach) 그룹이 함께하는 AI·디지털 전환(DX) 교육 기업입니다. 학교·교육청·공공기관·기업을 대상으로 생성형 AI 교육, 교원연수, DX 컨설팅, 배리어 프리 AI 교육을 제공합니다.',
     knowsAbout: ['생성형 AI 교육', 'AI 리터러시', '디지털 전환(DX)', '교원연수', 'Google Workspace', 'Gemini', '바이브 코딩', '배리어 프리 AI 교육'],
     areaServed: { '@type': 'Country', name: 'KR' },
     contactPoint: {
