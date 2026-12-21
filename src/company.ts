@@ -75,7 +75,7 @@ export const RECORDS = [
   { date: '2026. 12', title: '인천광역시교육청', desc: 'AI 시대 자녀교육을 위한 학부모 아카데미', category: 'Public & Gov' },
   { date: '2026. 01', title: '경기도교육연구원', desc: '박사급 연구원 대상 AI 역량 강화 강의', category: 'Public & Gov' },
   { date: '2025. 12~', title: '위례중·명륜여중·송전중 등', desc: '전국 소재 중학교 교원연수', category: 'Edu & Teachers' },
-  { date: '2025. 11', title: '인천시교육청 교육연수원', desc: 'AI 주도 시대, 구글로 수업하기', category: 'Public & Gov' },
+  { date: '2025. 11', title: '인천시교육청 교육연수원', desc: 'AI 주도 시대, 구글로 수업하기 (초등교원)', category: 'Public & Gov' },
   { date: '2025. 10', title: '경기도교육청 율곡연수원', desc: '5급 공무원 정책보고서 작성 AI 강의', category: 'Public & Gov' },
   { date: '2025. 10', title: '파주교육청 관내 초등학교', desc: 'AI 시대 우리 아이와 함께 성장하기', category: 'Global & Spec' },
   { date: '2025. 06', title: '구글코리아 본사', desc: '제미나이 아카데미(Gemini Academy) 강의', category: 'Global & Spec' },
