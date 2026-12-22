@@ -65,7 +65,7 @@ export default function App() {
                 <span className="font-sans text-[14px] sm:text-[15px] font-medium tracking-[0.02em] text-[#2a3890] whitespace-nowrap">구글 공식 PD 파트너사 · Higher Education</span>
               </span>
               <span className="mt-4 font-sans text-[14px] sm:text-[15px] font-light text-ink/50 text-center px-4 leading-relaxed">
-                교수·교직원, 연구원, 공무원, 기업 연수부터 <br className="sm:hidden" />중·고등학생 진로 설계 프로그램까지, AI 교육 전문 기업
+                교수·교직원, 교원, 연구원, 공무원, 기업 연수부터 <br className="sm:hidden" />중·고등학생 진로 설계 프로그램까지, AI 교육 전문 기업
               </span>
             </div>
             
