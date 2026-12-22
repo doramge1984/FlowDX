@@ -6,6 +6,7 @@
 import { Icon } from '@iconify/react';
 import { Background3D } from './components/Background3D';
 import { ContactForm } from './components/ContactForm';
+import { COMPANY, FAQ, PRESS, RECORDS } from './company';
 
 export default function App() {
   return (
@@ -30,11 +31,13 @@ export default function App() {
               referrerPolicy="no-referrer"
             />
           </a>
+          <a href="#contact" className="md:hidden font-serif italic text-lg px-5 py-1.5 border border-slate-600 text-slate-200 hover:bg-white hover:text-slate-900 transition-all rounded-full">문의하기</a>
           <div className="hidden md:flex items-center gap-10">
             <a href="#mission" className="font-mono text-sm text-slate-300 hover:text-white uppercase tracking-widest transition-colors">About</a>
             <a href="#experts" className="font-mono text-sm text-slate-300 hover:text-white uppercase tracking-widest transition-colors">Experts</a>
             <a href="#program" className="font-mono text-sm text-slate-300 hover:text-white uppercase tracking-widest transition-colors">Program</a>
             <a href="#impact" className="font-mono text-sm text-slate-300 hover:text-white uppercase tracking-widest transition-colors">Impact</a>
+            <a href="#faq" className="font-mono text-sm text-slate-300 hover:text-white uppercase tracking-widest transition-colors">FAQ</a>
             <a href="#contact" className="font-serif italic text-xl px-6 py-1.5 border border-slate-600 text-slate-200 hover:bg-white hover:text-slate-900 transition-all rounded-full">문의하기</a>
           </div>
         </div>
@@ -120,7 +123,7 @@ export default function App() {
               </div>
               <div className="md:w-1/2 md:pt-12">
                 <p className="text-xl text-neutral-600 font-light leading-relaxed border-l-2 border-indigo-100 pl-6">
-                  FlowDX는 단순한 강사진이 아닌, 글로벌 기술력을 검증받은 국내 최고 수준의 <strong className="text-indigo-600 font-medium">구글 인증 전문가 집단</strong>과 함께합니다.
+                  FlowDX는 <strong className="text-indigo-600 font-medium">구글 공식 PD 파트너사</strong>로서, 단순한 강사진이 아닌 글로벌 기술력을 검증받은 국내 최고 수준의 <strong className="text-indigo-600 font-medium">구글 인증 전문가 집단</strong>과 함께합니다.
                 </p>
               </div>
             </div>
@@ -296,29 +299,29 @@ export default function App() {
                 </div>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                  {/* Media Card 1 */}
-                  <div className="group flex flex-col gap-6 p-10 bg-white border border-slate-200 shadow-sm rounded-2xl hover:shadow-xl hover:border-indigo-200 transition-all duration-400">
-                    <div className="flex flex-col justify-center">
-                      <div className="flex items-center gap-3 mb-5">
-                        <span className="w-2 h-2 rounded-full bg-blue-500"></span>
-                        <span className="text-indigo-600 text-xs font-bold tracking-widest uppercase">MEDIA TODAY ASIA</span>
-                      </div>
-                      <h4 className="text-2xl font-bold text-slate-900 mb-4 leading-snug group-hover:text-indigo-700 transition-colors">파주교육지원청, AI 소통 역량<br/>강화 연수 운영</h4>
-                      <p className="text-[15px] text-slate-600 line-clamp-3 leading-relaxed font-light">'2025 파주 通通통통 교육공동체'의 디지털 전환을 위해 FlowDX가 함께했습니다. 미래 교육의 새로운 패러다임을 제시하며 성공적으로 마무리되었습니다.</p>
-                    </div>
-                  </div>
-                  
-                  {/* Media Card 2 */}
-                  <div className="group flex flex-col gap-6 p-10 bg-white border border-slate-200 shadow-sm rounded-2xl hover:shadow-xl hover:border-indigo-200 transition-all duration-400">
-                    <div className="flex flex-col justify-center">
-                      <div className="flex items-center gap-3 mb-5">
-                        <span className="w-2 h-2 rounded-full bg-indigo-500"></span>
-                        <span className="text-indigo-600 text-xs font-bold tracking-widest uppercase">J NEWS TIMES</span>
-                      </div>
-                      <h4 className="text-2xl font-bold text-slate-900 mb-4 leading-snug group-hover:text-indigo-700 transition-colors">인천교육연수원, 초·중등<br/>교실수업혁명 직무연수 성료</h4>
-                      <p className="text-[15px] text-slate-600 line-clamp-3 leading-relaxed font-light">공교육 현장의 근본적 변화를 이끄는 파트너로서, 인천시교육청 교원들의 미래 교육 역량을 한층 끌어올렸다는 평가를 받았습니다.</p>
-                    </div>
-                  </div>
+                  {PRESS.map((p) => {
+                    const body = (
+                      <>
+                        <div className="flex items-center justify-between gap-3 mb-5">
+                          <span className="flex items-center gap-3">
+                            <span className="w-2 h-2 rounded-full bg-indigo-500"></span>
+                            <span className="text-indigo-600 text-xs font-bold tracking-widest uppercase">{p.media}</span>
+                          </span>
+                          {p.date && <span className="font-mono text-xs text-slate-400">{p.date}</span>}
+                        </div>
+                        {p.kind && <span className="self-start mb-3 px-3 py-1 bg-indigo-50 text-indigo-700 text-[11px] font-bold rounded-full border border-indigo-100">{p.kind}</span>}
+                        <h3 className="text-2xl font-bold text-slate-900 mb-4 leading-snug group-hover:text-indigo-700 transition-colors">{p.title}</h3>
+                        <p className="text-[15px] text-slate-600 line-clamp-3 leading-relaxed font-light">{p.summary}</p>
+                        {p.url && <span className="mt-auto pt-6 text-sm font-medium text-indigo-600 flex items-center gap-1">기사 보기 <Icon icon="solar:arrow-right-up-linear" /></span>}
+                      </>
+                    );
+                    const cls = "group flex flex-col p-10 bg-white border border-slate-200 shadow-sm rounded-2xl hover:shadow-xl hover:border-indigo-200 transition-all duration-400";
+                    return p.url ? (
+                      <a key={p.title} href={p.url} target="_blank" rel="noopener noreferrer" className={cls}>{body}</a>
+                    ) : (
+                      <article key={p.title} className={cls}>{body}</article>
+                    );
+                  })}
                 </div>
               </div>
 
@@ -327,7 +330,7 @@ export default function App() {
         </section>
 
         {/* Section 4: Infinite Ticker Records */}
-        <section className="py-24 border-y border-slate-200 bg-white overflow-hidden flex flex-col justify-center relative">
+        <section id="impact" className="py-24 border-y border-slate-200 bg-white overflow-hidden flex flex-col justify-center relative">
           {/* Subtle gradient overlay for edges */}
           <div className="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-white to-transparent z-10 pointer-events-none"></div>
           <div className="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-white to-transparent z-10 pointer-events-none"></div>
@@ -339,28 +342,8 @@ export default function App() {
           
           <div className="relative w-full flex overflow-hidden group">
             <div className="flex animate-marquee whitespace-nowrap w-max group-hover:[animation-play-state:paused]">
-              {[
-                { date: "2026. 01", title: "경기도교육연구원", desc: "박사급 연구원 대상 AI 역량 강화 강의", category: "Public & Gov" },
-                { date: "2025. 11", title: "인천시교육청 교육연수원", desc: "AI 주도 시대, 구글로 수업하기", category: "Public & Gov" },
-                { date: "2025. 10", title: "경기도교육청 율곡연수원", desc: "5급 공무원 정책보고서 작성 AI 강의", category: "Public & Gov" },
-                { date: "2025. 02~", title: "대원외고·위례한빛고 등", desc: "특목고 및 일반고 교원연수", category: "Edu & Teachers" },
-                { date: "2025. 12~", title: "위례중·명륜여중·송전중 등", desc: "전국 소재 중학교 교원연수", category: "Edu & Teachers" },
-                { date: "2025. 06", title: "고려대학교 사업단", desc: "교원연수 강사양성과정 실전 연수 진행", category: "Edu & Teachers" },
-                { date: "2025. 01~", title: "한국과학창의재단", desc: "찾아가는 학교 컨설팅", category: "Edu & Teachers" },
-                { date: "2025. 06", title: "구글코리아 본사", desc: "제미나이 아카데미(Gemini Academy) 강의", category: "Global & Spec" },
-                { date: "2025. 10", title: "파주교육청 관내 초등학교", desc: "AI 시대 우리 아이와 함께 성장하기", category: "Global & Spec" },
-                // Duplicate for seamless infinite scroll
-                { date: "2026. 01", title: "경기도교육연구원", desc: "박사급 연구원 대상 AI 역량 강화 강의", category: "Public & Gov" },
-                { date: "2025. 11", title: "인천시교육청 교육연수원", desc: "AI 주도 시대, 구글로 수업하기", category: "Public & Gov" },
-                { date: "2025. 10", title: "경기도교육청 율곡연수원", desc: "5급 공무원 정책보고서 작성 AI 강의", category: "Public & Gov" },
-                { date: "2025. 02~", title: "대원외고·위례한빛고 등", desc: "특목고 및 일반고 교원연수", category: "Edu & Teachers" },
-                { date: "2025. 12~", title: "위례중·명륜여중·송전중 등", desc: "전국 소재 중학교 교원연수", category: "Edu & Teachers" },
-                { date: "2025. 06", title: "고려대학교 사업단", desc: "교원연수 강사양성과정 실전 연수 진행", category: "Edu & Teachers" },
-                { date: "2025. 01~", title: "한국과학창의재단", desc: "찾아가는 학교 컨설팅", category: "Edu & Teachers" },
-                { date: "2025. 06", title: "구글코리아 본사", desc: "제미나이 아카데미(Gemini Academy) 강의", category: "Global & Spec" },
-                { date: "2025. 10", title: "파주교육청 관내 초등학교", desc: "AI 시대 우리 아이와 함께 성장하기", category: "Global & Spec" },
-              ].map((record, i) => (
-                <div key={i} className="inline-flex flex-col justify-center px-12 py-10 border-y border-r border-slate-100 min-w-[420px] hover:bg-slate-50 transition-colors cursor-default first:border-l group/card">
+              {[...RECORDS, ...RECORDS].map((record, i) => (
+                <div key={i} aria-hidden={i >= RECORDS.length ? true : undefined} className="inline-flex flex-col justify-center px-12 py-10 border-y border-r border-slate-100 min-w-[420px] hover:bg-slate-50 transition-colors cursor-default first:border-l group/card">
                   <div className="flex items-center gap-4 mb-5">
                     <span className="px-3 py-1.5 bg-indigo-50 text-indigo-700 text-[11px] font-bold tracking-widest uppercase rounded-full border border-indigo-100">{record.category}</span>
                     <span className="font-mono text-sm text-slate-400 flex items-center gap-2">
@@ -376,6 +359,28 @@ export default function App() {
           </div>
         </section>
 
+
+        {/* Section 5: FAQ (검색엔진·AI 검색이 회사 정보를 이해하도록 돕는 자주 묻는 질문) */}
+        <section id="faq" className="py-32 px-6 bg-white relative border-t border-neutral-200">
+          <div className="max-w-4xl mx-auto">
+            <div className="flex items-center gap-3 mb-6">
+              <div className="h-px w-8 bg-indigo-600"></div>
+              <span className="font-mono text-sm text-indigo-600 uppercase tracking-widest">FAQ</span>
+            </div>
+            <h2 className="font-serif text-4xl md:text-5xl text-ink tracking-tight mb-14">자주 묻는 질문</h2>
+            <div className="divide-y divide-neutral-200 border-y border-neutral-200">
+              {FAQ.map((f) => (
+                <details key={f.q} className="group py-7">
+                  <summary className="flex items-center justify-between gap-6 cursor-pointer list-none text-xl md:text-2xl font-bold text-slate-900 hover:text-indigo-700 transition-colors">
+                    <h3>{f.q}</h3>
+                    <Icon icon="solar:alt-arrow-down-linear" className="shrink-0 text-2xl text-indigo-400 transition-transform group-open:rotate-180" />
+                  </summary>
+                  <p className="mt-5 text-[17px] text-neutral-600 font-light leading-relaxed">{f.a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
 
         {/* Section 6: Contact */}
         <section id="contact" className="py-32 px-6 relative border-t border-neutral-200 overflow-hidden">
@@ -397,7 +402,7 @@ export default function App() {
               <div className="space-y-8 border-l pl-8 border-neutral-300">
                 <div>
                   <span className="block font-mono text-xs uppercase text-neutral-400 mb-2">Official Email</span>
-                  <span className="font-mono text-xl text-ink">ai@flowdx.kr</span>
+                  <a href={`mailto:${COMPANY.email}`} className="font-mono text-xl text-ink hover:text-indigo-600 transition-colors">{COMPANY.email}</a>
                 </div>
                 <div>
                   <span className="block font-mono text-xs uppercase text-neutral-400 mb-2">Our Slogan</span>
@@ -423,6 +428,14 @@ export default function App() {
               referrerPolicy="no-referrer"
             />
           </div>
+          <address className="not-italic mb-8 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-neutral-500">
+            <span>상호 {COMPANY.name}({COMPANY.nameKo})</span>
+            {COMPANY.ceo && <span>대표 {COMPANY.ceo}</span>}
+            {COMPANY.bizNumber && <span>사업자등록번호 {COMPANY.bizNumber}</span>}
+            {COMPANY.address && <span>주소 {COMPANY.address}</span>}
+            {COMPANY.phone && <span>전화 <a href={`tel:${COMPANY.phone}`} className="hover:text-indigo-600">{COMPANY.phone}</a></span>}
+            <span>이메일 <a href={`mailto:${COMPANY.email}`} className="hover:text-indigo-600">{COMPANY.email}</a></span>
+          </address>
           <span className="font-mono text-xs text-neutral-400 uppercase tracking-[0.2em] flex items-center gap-2">
             © <span className="font-serif text-sm tracking-normal capitalize bg-clip-text text-transparent bg-gradient-to-br from-ink via-indigo-900 to-indigo-600">FlowDX</span> — NEXT GENERATION AI EDUCATION PARTNER
           </span>
