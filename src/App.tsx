@@ -59,14 +59,14 @@ export default function App() {
               FlowDX
             </h1>
 
-            <div className="mt-6 flex flex-col items-center gap-2 animate-fade-in" style={{ animationDelay: '0.3s' }}>
-              <span className="inline-flex flex-col sm:flex-row items-center justify-center gap-x-2 gap-y-1 rounded-3xl sm:rounded-full border border-indigo-200 bg-white/70 px-5 py-2 shadow-sm backdrop-blur-sm">
-                <span className="font-sans text-sm md:text-base font-semibold text-[#2a3890]">구글 공식 PD 파트너사</span>
-                <span className="hidden sm:inline-block h-3 w-px bg-indigo-200" aria-hidden="true"></span>
-                <span className="font-mono text-xs md:text-sm tracking-wider text-indigo-500 text-center">Higher Education <span className="block sm:inline font-sans tracking-normal">(대학 교육 분야: 교수·교직원·대학생)</span></span>
+            <div className="mt-6 flex flex-col items-center animate-fade-in" style={{ animationDelay: '0.3s' }}>
+              <span className="inline-flex items-center gap-2.5 rounded-full border border-[#2a3890]/25 bg-white/60 px-5 py-2 backdrop-blur-sm">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#2a3890]" aria-hidden="true"></span>
+                <span className="font-sans text-[14px] sm:text-[15px] font-medium tracking-[0.02em] text-[#2a3890] whitespace-nowrap">구글 공식 PD 파트너사 · Higher Education</span>
               </span>
-              <span className="font-sans text-xs md:text-sm text-ink/50 text-center px-4">
-                교수·교직원부터 연구원, 공무원, 기업 재직자까지, 성인 대상 AI 교육 전문 기업
+              <span className="mt-2.5 font-sans text-[13px] sm:text-sm font-light text-[#2a3890]/60">대학 교육 분야 · 교수·교직원·대학생</span>
+              <span className="mt-4 font-sans text-[14px] sm:text-[15px] font-light text-ink/50 text-center px-4 leading-relaxed">
+                교수·교직원, 연구원, 공무원, 기업 연수부터 <br className="sm:hidden" />중·고등학생 진로 설계 프로그램까지, AI 교육 전문 기업
               </span>
             </div>
             
@@ -289,6 +289,15 @@ export default function App() {
                 <h3 className="font-sans font-bold text-2xl text-white mb-3">기업용 AI 업무 생산성 혁신</h3>
                 <p className="font-sans text-[17px] text-indigo-300 font-medium mb-6 leading-snug">기업 임직원, 스타트업, 소상공인</p>
                 <p className="text-base text-indigo-50/80 font-light leading-relaxed">실제 산업 현장의 워크플로우를 분석하여 생성형 AI와 구글 워크스페이스를 결합한 전사적 맞춤형 DX 로드맵을 제공합니다.</p>
+              </div>
+              <div className="program-card md:col-span-2 lg:col-span-3 p-10 md:p-12 bg-gradient-to-br from-indigo-600/30 to-white/5 backdrop-blur-md border border-indigo-400/40 hover:bg-indigo-600/40 hover:border-indigo-300/60 transition-all duration-300 rounded-2xl shadow-xl md:flex md:items-start md:gap-12">
+                <span className="font-mono text-5xl text-white/20 mb-8 md:mb-0 block font-light">07</span>
+                <div className="flex-1">
+                  <span className="inline-block mb-4 px-3 py-1 rounded-full border border-indigo-300/40 text-indigo-200 font-mono text-[11px] md:text-xs tracking-wide md:tracking-widest uppercase whitespace-nowrap">Signature Program · 중·고등학생</span>
+                  <h3 className="font-sans font-bold text-2xl md:text-3xl text-white mb-2">AI 커리어 디자인 랩</h3>
+                  <p className="font-sans text-[17px] md:text-lg text-indigo-300 font-medium mb-6 leading-snug">진로에서 출발하는 AI 심화 탐구 프로젝트</p>
+                  <p className="text-base md:text-[17px] text-indigo-50/80 font-light leading-relaxed max-w-4xl">학생이 희망 진로에서 스스로 질문을 찾고, AI로 자료를 분석해 결과물까지 완성하는 프로젝트형 과정입니다. 탐구의 전 과정이 세특과 자연스럽게 연계되도록 설계합니다.</p>
+                </div>
               </div>
             </div>
           </div>
