@@ -88,6 +88,7 @@ export const RECORDS = [
   { date: '2025. 11', title: '인천시교육청 교육연수원', desc: 'AI 주도 시대, 구글로 수업하기 (초등교원)', category: 'Public & Gov' },
   { date: '2025. 10', title: '경기도교육청 율곡연수원', desc: '5급 공무원 정책보고서 작성 AI 강의', category: 'Public & Gov' },
   { date: '2025. 10', title: '파주교육청 관내 초등학교', desc: 'AI 시대 우리 아이와 함께 성장하기', category: 'Global & Spec' },
+  { date: '2025. 07~08', title: '세경대학교', desc: '소상공인 마케팅 AI 연수', category: 'Industry' },
   { date: '2025. 06', title: '구글코리아 본사', desc: '제미나이 아카데미(Gemini Academy) 강의', category: 'Global & Spec' },
   { date: '2025. 06', title: '고려대학교 사업단', desc: '교원연수 강사양성과정 실전 연수 진행', category: 'Edu & Teachers' },
   { date: '2025. 02~', title: '대원외고·위례한빛고 등', desc: '특목고 및 일반고 교원연수', category: 'Edu & Teachers' },
