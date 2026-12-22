@@ -1,12 +1,12 @@
 # FlowDX (플로우디엑스)
 
-> FlowDX는 구글 공식 PD 파트너사로, 구글 인증 전문가(Google Certified Trainer·Coach) 그룹이 함께하는 AI·디지털 전환(DX) 교육 기업입니다. 슬로건은 "기술의 소외 없는 흐름을 통해, 모두를 위한 디지털 기회를 확장합니다."입니다.
+> FlowDX는 구글 공식 PD 파트너사(Higher Education)로, 구글 인증 전문가(Google Certified Trainer·Coach) 그룹이 함께하는 AI·디지털 전환(DX) 교육 기업입니다. 슬로건은 "기술의 소외 없는 흐름을 통해, 모두를 위한 디지털 기회를 확장합니다."입니다.
 
 - 웹사이트: https://flowdx.kr
 - 공식 이메일: ai@flowdx.kr
 - 분야: 생성형 AI 교육, AI 리터러시, 교원연수, 공공·학교 디지털 전환(DX) 컨설팅, 기업 AI 업무 생산성 교육, 배리어 프리 AI 교육, 디지털 격차 해소 교육
 - 대표: 이애진 (AI 에듀케이터, 구글 공인 트레이너)
-- 강점: 구글 공식 PD 파트너사, 구글 공식 인증 트레이너·코치진, Gemini·Google Workspace 등 최신 AI 기술의 교육 현장 적용
+- 강점: 구글 공식 PD 파트너사(Higher Education) — 대학 교육 분야(교수·교직원·대학생) 구글 공식 교육(Professional Development) 파트너. 교수·교직원부터 연구원, 공무원, 기업 재직자까지 성인 대상 AI 교육 전문, 구글 공식 인증 트레이너·코치진, Gemini·Google Workspace 등 최신 AI 기술의 교육 현장 적용
 
 ## 교육 프로그램
 - AI 리터러시 & 생성형 AI 활용: 학생, 교원, 학부모, 공공기관 임직원 대상. 생성형 AI 원리, 프롬프트 엔지니어링, AI 윤리, 업무 자동화.

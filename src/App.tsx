@@ -58,6 +58,17 @@ export default function App() {
             <h1 className="mt-6 font-serif text-3xl sm:text-4xl tracking-[0.05em] leading-none select-none bg-clip-text text-transparent bg-gradient-to-br from-[#2a3890] to-indigo-500">
               FlowDX
             </h1>
+
+            <div className="mt-6 flex flex-col items-center gap-2 animate-fade-in" style={{ animationDelay: '0.3s' }}>
+              <span className="inline-flex flex-col sm:flex-row items-center justify-center gap-x-2 gap-y-1 rounded-3xl sm:rounded-full border border-indigo-200 bg-white/70 px-5 py-2 shadow-sm backdrop-blur-sm">
+                <span className="font-sans text-sm md:text-base font-semibold text-[#2a3890]">구글 공식 PD 파트너사</span>
+                <span className="hidden sm:inline-block h-3 w-px bg-indigo-200" aria-hidden="true"></span>
+                <span className="font-mono text-xs md:text-sm tracking-wider text-indigo-500">Higher Education <span className="font-sans tracking-normal">(대학 교육 분야: 교수·교직원·대학생)</span></span>
+              </span>
+              <span className="font-sans text-xs md:text-sm text-ink/50 text-center px-4">
+                교수·교직원부터 연구원, 공무원, 기업 재직자까지, 성인 대상 AI 교육 전문 기업
+              </span>
+            </div>
             
             <div className="mt-10 md:mt-12 max-w-2xl md:max-w-4xl text-center animate-fade-in" style={{ animationDelay: '0.6s' }}>
               <p className="font-serif italic text-[22px] sm:text-[26px] md:text-[30px] text-ink/80 mb-6 md:mb-8 leading-relaxed">"기술의 소외 없는 흐름을 통해,<br />모두를 위한 디지털 기회를 확장합니다."</p>
@@ -123,7 +134,7 @@ export default function App() {
               </div>
               <div className="md:w-1/2 md:pt-12">
                 <p className="text-xl text-neutral-600 font-light leading-relaxed border-l-2 border-indigo-100 pl-6">
-                  FlowDX는 <strong className="text-indigo-600 font-medium">구글 공식 PD 파트너사</strong>로서, 단순한 강사진이 아닌 글로벌 기술력을 검증받은 국내 최고 수준의 <strong className="text-indigo-600 font-medium">구글 인증 전문가 집단</strong>과 함께합니다.
+                  FlowDX는 <strong className="text-indigo-600 font-medium">구글 공식 PD 파트너사(Higher Education)</strong>로서, 단순한 강사진이 아닌 글로벌 기술력을 검증받은 국내 최고 수준의 <strong className="text-indigo-600 font-medium">구글 인증 전문가 집단</strong>과 함께합니다.
                 </p>
               </div>
             </div>

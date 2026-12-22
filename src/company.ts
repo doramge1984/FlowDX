@@ -14,7 +14,7 @@ export const COMPANY = {
 export const FAQ = [
   {
     q: 'FlowDX는 어떤 회사인가요?',
-    a: 'FlowDX(플로우디엑스)는 구글 공식 PD 파트너사로, 구글 인증 전문가(Google Certified Trainer·Coach) 그룹이 함께하는 AI·디지털 전환(DX) 교육 전문 기업입니다. "기술의 소외 없는 흐름을 통해, 모두를 위한 디지털 기회를 확장합니다"라는 사명 아래 학교, 교육청, 공공기관, 기업을 대상으로 AI 교육과 DX 컨설팅을 제공합니다.',
+    a: 'FlowDX(플로우디엑스)는 구글 공식 PD 파트너사(Higher Education)로, 구글 인증 전문가(Google Certified Trainer·Coach) 그룹이 함께하는 AI·디지털 전환(DX) 교육 전문 기업입니다. "기술의 소외 없는 흐름을 통해, 모두를 위한 디지털 기회를 확장합니다"라는 사명 아래 학교, 교육청, 공공기관, 기업을 대상으로 AI 교육과 DX 컨설팅을 제공합니다.',
   },
   {
     q: '어떤 교육 프로그램을 운영하나요?',
