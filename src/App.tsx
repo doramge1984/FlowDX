@@ -63,7 +63,7 @@ export default function App() {
               <span className="inline-flex flex-col sm:flex-row items-center justify-center gap-x-2 gap-y-1 rounded-3xl sm:rounded-full border border-indigo-200 bg-white/70 px-5 py-2 shadow-sm backdrop-blur-sm">
                 <span className="font-sans text-sm md:text-base font-semibold text-[#2a3890]">구글 공식 PD 파트너사</span>
                 <span className="hidden sm:inline-block h-3 w-px bg-indigo-200" aria-hidden="true"></span>
-                <span className="font-mono text-xs md:text-sm tracking-wider text-indigo-500">Higher Education <span className="font-sans tracking-normal">(대학 교육 분야: 교수·교직원·대학생)</span></span>
+                <span className="font-mono text-xs md:text-sm tracking-wider text-indigo-500 text-center">Higher Education <span className="block sm:inline font-sans tracking-normal">(대학 교육 분야: 교수·교직원·대학생)</span></span>
               </span>
               <span className="font-sans text-xs md:text-sm text-ink/50 text-center px-4">
                 교수·교직원부터 연구원, 공무원, 기업 재직자까지, 성인 대상 AI 교육 전문 기업
