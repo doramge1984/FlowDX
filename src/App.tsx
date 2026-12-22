@@ -64,7 +64,6 @@ export default function App() {
                 <span className="w-1.5 h-1.5 rounded-full bg-[#2a3890]" aria-hidden="true"></span>
                 <span className="font-sans text-[14px] sm:text-[15px] font-medium tracking-[0.02em] text-[#2a3890] whitespace-nowrap">구글 공식 PD 파트너사 · Higher Education</span>
               </span>
-              <span className="mt-2.5 font-sans text-[13px] sm:text-sm font-light text-[#2a3890]/60">대학 교육 분야 · 교수·교직원·대학생</span>
               <span className="mt-4 font-sans text-[14px] sm:text-[15px] font-light text-ink/50 text-center px-4 leading-relaxed">
                 교수·교직원, 연구원, 공무원, 기업 연수부터 <br className="sm:hidden" />중·고등학생 진로 설계 프로그램까지, AI 교육 전문 기업
               </span>
@@ -134,7 +133,7 @@ export default function App() {
               </div>
               <div className="md:w-1/2 md:pt-12">
                 <p className="text-xl text-neutral-600 font-light leading-relaxed border-l-2 border-indigo-100 pl-6">
-                  FlowDX는 <strong className="text-indigo-600 font-medium">구글 공식 PD 파트너사(Higher Education)</strong>로서, 단순한 강사진이 아닌 글로벌 기술력을 검증받은 국내 최고 수준의 <strong className="text-indigo-600 font-medium">구글 인증 전문가 집단</strong>과 함께합니다.
+                  FlowDX는 <strong className="text-indigo-600 font-medium">구글 공식 PD 파트너사(Higher Education)</strong>로서 대학 교육 분야의 교수·교직원·대학생 AI 교육을 함께하며, 단순한 강사진이 아닌 글로벌 기술력을 검증받은 국내 최고 수준의 <strong className="text-indigo-600 font-medium">구글 인증 전문가 집단</strong>과 함께합니다.
                 </p>
               </div>
             </div>
