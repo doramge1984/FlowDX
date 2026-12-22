@@ -133,7 +133,7 @@ export default function App() {
               </div>
               <div className="md:w-1/2 md:pt-12">
                 <p className="text-xl text-neutral-600 font-light leading-relaxed border-l-2 border-indigo-100 pl-6">
-                  FlowDX는 <strong className="text-indigo-600 font-medium">구글 공식 PD 파트너사(Higher Education)</strong>로서 대학 교육 분야의 교수·교직원·대학생 AI 교육을 함께하며, 단순한 강사진이 아닌 글로벌 기술력을 검증받은 국내 최고 수준의 <strong className="text-indigo-600 font-medium">구글 인증 전문가 집단</strong>과 함께합니다.
+                  FlowDX는 <strong className="text-indigo-600 font-medium">구글 공식 PD 파트너사(Higher Education)</strong>로서, 단순한 강사진이 아닌 글로벌 기술력을 검증받은 국내 최고 수준의 <strong className="text-indigo-600 font-medium">구글 인증 전문가 집단</strong>과 함께합니다.
                 </p>
               </div>
             </div>
@@ -250,6 +250,28 @@ export default function App() {
                 <span className="block mb-6">모든 수준을 아우르는</span>
                 <span className="italic text-indigo-200 block leading-[1.4]">미래를 여는 맞춤형 솔루션.</span>
               </h2>
+            </div>
+
+            <div className="mb-20">
+              <div className="flex items-center gap-3 mb-8">
+                <div className="h-px w-12 bg-indigo-300/60"></div>
+                <span className="font-sans text-lg md:text-xl text-white font-medium">누구를 교육하나요</span>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                {[
+                  { k: 'University', t: '대학', d: '교수·교직원·대학생 AI 역량 강화', n: '구글 공식 PD 파트너사 · Higher Education' },
+                  { k: 'School & Public', t: '학교·공공기관', d: '교원·공무원·연구원 AI 연수', n: '교육청·연수원·연구기관' },
+                  { k: 'Enterprise', t: '기업', d: '임직원 생성형 AI 활용 · 업무 자동화 교육', n: '재직자·임원 맞춤 과정' },
+                  { k: 'Students', t: '학생', d: 'AI 커리어 디자인 랩 · 진로 연계 심화 탐구', n: '중·고등학생 대상' },
+                ].map((a) => (
+                  <div key={a.t} className="p-8 rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md hover:border-indigo-400/50 hover:bg-indigo-600/20 transition-all duration-300">
+                    <span className="font-mono text-xs text-indigo-300/80 uppercase tracking-widest block mb-4">{a.k}</span>
+                    <h3 className="font-sans font-bold text-2xl text-white mb-3">{a.t}</h3>
+                    <p className="font-sans text-base text-indigo-50/85 font-light leading-relaxed mb-4">{a.d}</p>
+                    <p className="font-sans text-sm text-indigo-300 font-medium">{a.n}</p>
+                  </div>
+                ))}
+              </div>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
