@@ -73,13 +73,16 @@ export const PRESS = [
 // 주요 실적 (Impact & Records). 최신순으로 적으면 됩니다.
 export const RECORDS = [
   { date: '2026. 12', title: '인천광역시교육청', desc: 'AI 시대 자녀교육을 위한 학부모 아카데미', category: 'Public & Gov' },
+  { date: '2026. 11', title: '성균관대학교', desc: '제미나이 아카데미 (Gemini Academy)', category: 'University' },
   { date: '2026. 11', title: '대진대학교', desc: '교수 특강 (구글 도구·바이브코딩)', category: 'University' },
   { date: '2026. 11', title: '경기도교육청 율곡연수원', desc: '7급 직무역량 향상과정 · 교육공무직원 역량향상과정', category: 'Public & Gov' },
+  { date: '2026. 10', title: '숙명여자대학교', desc: '제미나이 아카데미 (Gemini Academy)', category: 'University' },
   { date: '2026. 10', title: '순천대학교', desc: '제조 현장 업무자동화 (재직자 대상)', category: 'Industry' },
   { date: '2026. 09~10', title: '용인·이천 교육지원청 등', desc: '교육행정직·방과후 지원인력 AI 역량강화 연수', category: 'Public & Gov' },
   { date: '2026. 09', title: '고려대학교', desc: '구글 대학생 제미나이 연수 (고용노동부·Google)', category: 'University' },
   { date: '2026. 09', title: '경기도교육청 율곡연수원', desc: '6급 승진자 「제미나이 & 노트북LM, A.I라는 키」', category: 'Public & Gov' },
   { date: '2026. 04', title: '한양대학교', desc: '제미나이 아카데미 (교직원)', category: 'University' },
+  { date: '2026. 01', title: '서울대학교 사범대학 국어교육과', desc: '교수 AI 자문', category: 'University' },
   { date: '2026. 01', title: '경기도교육연구원', desc: '박사급 연구원 대상 AI 역량 강화 강의', category: 'Public & Gov' },
   { date: '2025. 12~', title: '위례중·명륜여중·송전중 등', desc: '전국 소재 중학교 교원연수', category: 'Edu & Teachers' },
   { date: '2025. 11', title: '인천시교육청 교육연수원', desc: 'AI 주도 시대, 구글로 수업하기 (초등교원)', category: 'Public & Gov' },
