@@ -82,7 +82,7 @@ export const RECORDS = [
   { date: '2026. 09', title: '고려대학교', desc: '구글 대학생 제미나이 연수 (고용노동부·Google)', category: 'University' },
   { date: '2026. 09', title: '경기도교육청 율곡연수원', desc: '6급 승진자 「제미나이 & 노트북LM, A.I라는 키」', category: 'Public & Gov' },
   { date: '2026. 04', title: '한양대학교', desc: '제미나이 아카데미 (교직원)', category: 'University' },
-  { date: '2026. 01', title: '서울대학교 사범대학 국어교육과', desc: '교수 AI 자문', category: 'University' },
+  { date: '2026. 01', title: '서울대학교 사범대학 국어교육과 교수', desc: '개인 AI 자문', category: 'University' },
   { date: '2026. 01', title: '경기도교육연구원', desc: '박사급 연구원 대상 AI 역량 강화 강의', category: 'Public & Gov' },
   { date: '2025. 12~', title: '위례중·명륜여중·송전중 등', desc: '전국 소재 중학교 교원연수', category: 'Edu & Teachers' },
   { date: '2025. 11', title: '인천시교육청 교육연수원', desc: 'AI 주도 시대, 구글로 수업하기 (초등교원)', category: 'Public & Gov' },
